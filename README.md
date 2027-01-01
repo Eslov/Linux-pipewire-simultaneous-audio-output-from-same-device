@@ -100,4 +100,9 @@ Switch back to the digital stereo profile (use whichever profile you had before)
 pactl set-card-profile alsa_card.pci-0000_08_00.0 output:iec958-stereo
 ```
 
+This makes it work but after rebooting it resets. So it needs to run these command on boot or login.
+
+Just make a simple script and tell your system to load it on boot or login
+
+
 AI was used to summarize what i did . Do not take this guide as an answer.
